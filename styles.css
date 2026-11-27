@@ -262,9 +262,7 @@ nav a:hover {
   color: var(--texto-suave);
 }
 
-/* ==========================================================
-   PRODUCTOS (Flexbox)
-   ========================================================== */
+/* PRODUCTOS (Flexbox) */
 .productos {
   display: flex;
   flex-wrap: wrap;
@@ -357,9 +355,7 @@ nav a:hover {
   margin-right: 0.4rem;
 }
 
-/* ==========================================================
-   RESEÑAS (Grid)
-   ========================================================== */
+/* RESEÑAS (Grid) */
 .grid-resenas {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -398,17 +394,13 @@ nav a:hover {
   font-size: 0.95rem;
 }
 
-/* ==========================================================
-   NOSOTROS
-   ========================================================== */
+/* NOSOTROS */
 #nosotros p {
   max-width: 60ch;
   font-size: 1.1rem;
 }
 
-/* ==========================================================
-   CARRITO
-   ========================================================== */
+/* CARRITO */
 .carrito-item {
   display: grid;
   grid-template-columns: 64px 1fr auto 90px auto;
@@ -506,9 +498,7 @@ nav a:hover {
   gap: 0.75rem;
 }
 
-/* ==========================================================
-   FOOTER
-   ========================================================== */
+/* FOOTER */
 footer {
   margin-top: 2rem;
   padding: 1.5rem 0;
@@ -517,9 +507,6 @@ footer {
   font-size: 0.9rem;
 }
 
-/* ==========================================================
-   FORMULARIO DE CONTACTO (modal)
-   ========================================================== */
 .overlay {
   position: fixed;
   inset: 0;
@@ -640,9 +627,6 @@ footer {
   color: var(--error);
 }
 
-/* ==========================================================
-   MEDIA QUERIES
-   ========================================================== */
 @media (max-width: 720px) {
   .header-interno {
     justify-content: center;
