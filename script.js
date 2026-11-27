@@ -32,9 +32,7 @@ document.addEventListener('keydown', e => {
   }
 });
 
-/* ==========================================================
-   PRODUCTOS
-   ========================================================== */
+/* PRODUCTOS */
 const API_URL = 'https://fakestoreapi.com/products';
 const contenedorProductos = document.getElementById('lista-productos');
 let productos = [];
@@ -110,9 +108,7 @@ async function cargarProductos() {
   }
 }
 
-/* ==========================================================
-   CARRITO
-   ========================================================== */
+/* CARRITO */
 const contadorCarrito = document.querySelector('.carrito-contador');
 const contenedorCarrito = document.getElementById('carrito-items');
 const carritoVacio = document.getElementById('carrito-vacio');
@@ -250,9 +246,7 @@ document.getElementById('finalizar-compra').addEventListener('click', () => {
   mensajeCompra.className = 'mensaje-form ok';
 });
 
-/* ==========================================================
-   FORMULARIO DE CONTACTO
-   ========================================================== */
+/* FORMULARIO DE CONTACTO */
 const formContacto = document.getElementById('form-contacto');
 const mensajeForm = document.getElementById('mensaje-form');
 
@@ -323,9 +317,7 @@ formContacto.addEventListener('submit', async e => {
   }
 });
 
-/* ==========================================================
-   INICIO
-   ========================================================== */
+/* INICIO */
 actualizarContador();
 renderCarrito();
 cargarProductos();
