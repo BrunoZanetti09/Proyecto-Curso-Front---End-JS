@@ -3,185 +3,215 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Repuestos Moto | Repuestos y accesorios para motos en La Plata</title>
+    <meta name="description" content="Repuestos y accesorios para motos. Tienda de La Plata desde 2002: kits de transmisión, pistón y biela, corta cadenas y más.">
+    <meta name="keywords" content="repuestos moto, accesorios moto, kit de transmisión, pistón y biela, La Plata">
+    <meta name="theme-color" content="#06325f">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_AR">
+    <meta property="og:title" content="Repuestos Moto">
+    <meta property="og:description" content="Todo lo que tu moto necesita, en un solo lugar.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="styles.css">
-    <title>Repuestos Moto</title>
 </head>
 <body>
+    <a class="saltar" href="#contenido">Saltar al contenido</a>
+
     <header>
-        <nav>
-            <ul>
-                <li><a href="#" onclick="mostrarSeccion('inicio', event)">Inicio</a></li>
-                <li><a href="#" onclick="mostrarSeccion('productos', event)">Productos</a></li>
-                <li><a href="#" onclick="toggleContacto(event)">Contacto</a></li>
-                <li><a href="#" onclick="mostrarSeccion('resenas', event)">Reseñas</a></li>
-                <li><a href="#" onclick="mostrarSeccion('nosotros', event)">Nosotros</a></li>
-                <li><a href="#" class="carrito-nav"> <i class="fa-solid fa-cart-shopping"></i> <span class="carrito-contador">0</span></a></li>
-            </ul>
-        </nav>
+        <div class="header-interno">
+            <a class="marca" href="#" data-seccion="inicio">Repuestos Moto</a>
+            <nav aria-label="Navegación principal">
+                <ul>
+                    <li><a href="#" data-seccion="inicio">Inicio</a></li>
+                    <li><a href="#" data-seccion="productos">Productos</a></li>
+                    <li><a href="#" data-seccion="resenas">Reseñas</a></li>
+                    <li><a href="#" data-seccion="nosotros">Nosotros</a></li>
+                    <li><a href="#" id="abrir-contacto" aria-haspopup="dialog">Contacto</a></li>
+                    <li>
+                        <a href="#" class="carrito-nav" data-seccion="carrito" aria-label="Ver carrito">
+                            <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
+                            <span class="carrito-contador" aria-live="polite">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-    <main>
-        <div id="overlay-contacto" class="overlay oculto">
-            <section class="form-card">
-                <button class="cerrar" onclick="toggleContacto(event)">&times;</button>
-                <form action="https://formspree.io/f/xgaewbdj" method="POST">
-                    <h2>Contactame</h2>
-                    <label>
-                        Nombre:
-                        <div class="input-icon">
-                            <i class="fa-solid fa-user"></i>
-                            <input type="text" name="Nombre">
-                        </div>
-                    </label>
-                    <label>
-                        Correo electrónico:
-                        <div class="input-icon">
-                            <i class="fa-solid fa-envelope"></i>
-                            <input type="email" name="email">
-                        </div>
-                    </label>
-                    <label>
-                        Mensaje:
-                        <div class="input-icon">
-                            <i class="fa-solid fa-message"></i>
-                            <textarea name="message"></textarea>
-                        </div>
-                    </label>
-                    <button type="submit"><i class="fa-solid fa-paper-plane"></i> Enviar</button>
-                </form>
-            </section>
-        </div>
+    <main id="contenido">
 
         <!-- INICIO -->
         <section id="inicio" class="pagina">
             <div class="hero">
-                <h1>Repuestos Moto</h1>
-                <p>Todo lo que tu moto necesita, en un solo lugar.</p>
+                <div class="contenedor">
+                    <h1>Repuestos Moto</h1>
+                    <p>Todo lo que tu moto necesita, en un solo lugar.</p>
+                    <a href="#" class="btn btn-acento" data-seccion="productos">Ver productos</a>
+                </div>
             </div>
-            <div class="galeria-flotante">
-                <img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?w=400" alt="Repuesto moto" class="foto-flotante img1">
-                <img src="https://images.unsplash.com/photo-1591637333184-19aa84b3e01f?w=400" alt="Repuesto moto" class="foto-flotante img2">
-                <img src="https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?w=400" alt="Repuesto moto" class="foto-flotante img3">
+
+            <div class="contenedor">
+                <div class="galeria">
+                    <figure>
+                        <img src="images/346114771220-69b1505304246880b917587243184076-1024-1024.jpeg" alt="Kit de transmisión con cadena, piñón y corona" loading="lazy">
+                        <figcaption>Kit de transmisión</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/piston.jpeg" alt="Kit de pistón y biela" loading="lazy">
+                        <figcaption>Kit de pistón y biela</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/cortacadena.jpeg" alt="Herramienta corta cadenas" loading="lazy">
+                        <figcaption>Corta cadenas</figcaption>
+                    </figure>
+                </div>
             </div>
         </section>
 
         <!-- PRODUCTOS -->
         <section id="productos" class="pagina oculto">
-            <h1>Productos</h1>
-            <div class="productos">
+            <div class="contenedor">
+                <h2>Productos</h2>
+                <div class="productos" id="lista-productos" aria-live="polite">
+                    <p class="estado">Cargando productos…</p>
+                </div>
+            </div>
+        </section>
 
-                <article class="tarjeta-producto">
-                    <img src="images/346114771220-69b1505304246880b917587243184076-1024-1024.jpeg" alt="Kit de Transmisión">
-                    <div class="tarjeta-contenido">
-                        <h2>Kit de Transmisión</h2>
-                        <p>Cadena, piñón y corona reforzados...</p>
-                        <span class="precio">$45.000</span>
-                        <button class="btn-carrito">
-                            <i class="fa-solid fa-cart-shopping"></i> Agregar al carrito
-                        </button>
-                    </div>
-                </article>
+        <!-- RESEÑAS -->
+        <section id="resenas" class="pagina oculto">
+            <div class="contenedor">
+                <h2>Reseñas</h2>
+                <div class="grid-resenas">
 
-                <article class="tarjeta-producto">
-                    <img src="images/piston.jpeg" alt="Kit pistón y biela">
-                    <div class="tarjeta-contenido">
-                        <h2>Kit pistón y biela</h2>
-                        <p>Pistón y biela reforzados</p>
-                        <span class="precio">$30.000</span>
-                        <button class="btn-carrito">
-                            <i class="fa-solid fa-cart-shopping"></i> Agregar al carrito
-                        </button>
-                    </div>
-                </article>
+                    <article class="resena">
+                        <div class="resena-header">
+                            <i class="fa-solid fa-circle-user" aria-hidden="true"></i>
+                            <div>
+                                <h3>Carlos G.</h3>
+                                <div class="estrellas" role="img" aria-label="5 de 5 estrellas">★★★★★</div>
+                            </div>
+                        </div>
+                        <p>Excelente atención, el repuesto llegó a tiempo y anda perfecto.</p>
+                    </article>
 
-                <article class="tarjeta-producto">
-                    <img src="images/cortacadena.jpeg" alt="Kit Corta Cadena">
-                    <div class="tarjeta-contenido">
-                        <h2>Kit Corta Cadena</h2>
-                        <p>corta cadenas premium</p>
-                        <span class="precio">$15.000</span>
-                        <button class="btn-carrito">
-                            <i class="fa-solid fa-cart-shopping"></i> Agregar al carrito
-                        </button>
-                    </div>
-                </article>
+                    <article class="resena">
+                        <div class="resena-header">
+                            <i class="fa-solid fa-circle-user" aria-hidden="true"></i>
+                            <div>
+                                <h3>Marina T.</h3>
+                                <div class="estrellas" role="img" aria-label="4 de 5 estrellas">★★★★☆</div>
+                            </div>
+                        </div>
+                        <p>Buenos precios, tardó un poco el envío pero valió la pena.</p>
+                    </article>
 
+                    <article class="resena">
+                        <div class="resena-header">
+                            <i class="fa-solid fa-circle-user" aria-hidden="true"></i>
+                            <div>
+                                <h3>Diego R.</h3>
+                                <div class="estrellas" role="img" aria-label="5 de 5 estrellas">★★★★★</div>
+                            </div>
+                        </div>
+                        <p>Ya es mi segunda compra, siempre repuestos originales.</p>
+                    </article>
+
+                    <article class="resena">
+                        <div class="resena-header">
+                            <i class="fa-solid fa-circle-user" aria-hidden="true"></i>
+                            <div>
+                                <h3>Lucía P.</h3>
+                                <div class="estrellas" role="img" aria-label="5 de 5 estrellas">★★★★★</div>
+                            </div>
+                        </div>
+                        <p>Me asesoraron bien para elegir el kit correcto, recomendado.</p>
+                    </article>
+
+                </div>
             </div>
         </section>
 
         <!-- NOSOTROS -->
         <section id="nosotros" class="pagina oculto">
-            <h1>Nosotros</h1>
-            <p>Somos una tienda humilde que empezo en 2002 con un local a la calle en la ciudad de la plata, ahora nos renovamos con una nueva pagina para llegar a muchas mas personas.</p>
+            <div class="contenedor">
+                <h2>Nosotros</h2>
+                <p>Somos una tienda humilde que empezó en 2002 con un local a la calle en la ciudad de La Plata. Ahora nos renovamos con una nueva página para llegar a muchas más personas.</p>
+            </div>
         </section>
 
-        <!-- RESEÑAS -->
-<section id="resenas" class="pagina oculto">
-    <h1>Reseñas</h1>
-    <div class="grid-resenas">
+        <!-- CARRITO -->
+        <section id="carrito" class="pagina oculto">
+            <div class="contenedor">
+                <h2>Tu carrito</h2>
+                <p id="carrito-vacio" class="estado">Tu carrito está vacío.</p>
+                <div id="carrito-items"></div>
 
-        <article class="resena">
-            <div class="resena-header">
-                <i class="fa-solid fa-circle-user"></i>
-                <div>
-                    <h3>Carlos G.</h3>
-                    <div class="estrellas">★★★★★</div>
+                <div class="carrito-resumen">
+                    <p class="carrito-total">Total: <strong id="carrito-total">$0</strong></p>
+                    <div class="carrito-acciones">
+                        <button type="button" class="btn btn-secundario" id="vaciar-carrito">Vaciar carrito</button>
+                        <button type="button" class="btn btn-principal" id="finalizar-compra">Finalizar compra</button>
+                    </div>
                 </div>
+                <p id="mensaje-compra" class="mensaje-form" role="status"></p>
             </div>
-            <p>Excelente atención, el repuesto llegó a tiempo y anda perfecto.</p>
-        </article>
+        </section>
 
-        <article class="resena">
-            <div class="resena-header">
-                <i class="fa-solid fa-circle-user"></i>
-                <div>
-                    <h3>Marina T.</h3>
-                    <div class="estrellas">★★★★☆</div>
-                </div>
-            </div>
-            <p>Buenos precios, tardó un poco el envío pero valió la pena.</p>
-        </article>
-
-        <article class="resena">
-            <div class="resena-header">
-                <i class="fa-solid fa-circle-user"></i>
-                <div>
-                    <h3>Diego R.</h3>
-                    <div class="estrellas">★★★★★</div>
-                </div>
-            </div>
-            <p>Ya es mi segunda compra, siempre repuestos originales.</p>
-        </article>
-
-        <article class="resena">
-            <div class="resena-header">
-                <i class="fa-solid fa-circle-user"></i>
-                <div>
-                    <h3>Lucía P.</h3>
-                    <div class="estrellas">★★★★★</div>
-                </div>
-            </div>
-            <p>Me asesoraron bien para elegir el kit correcto, recomendado.</p>
-        </article>
-
-    </div>
-</section>
     </main>
 
-    <footer></footer>
+    <footer>
+        <div class="contenedor">
+            <p>&copy; 2026 Repuestos Moto. La Plata, Buenos Aires, Argentina.</p>
+        </div>
+    </footer>
 
-    <script>
-        function toggleContacto(e) {
-            e.preventDefault();
-            document.getElementById('overlay-contacto').classList.toggle('oculto');
-        }
+    <!-- MODAL DE CONTACTO -->
+    <div id="overlay-contacto" class="overlay oculto" role="dialog" aria-modal="true" aria-labelledby="titulo-contacto">
+        <section class="form-card">
+            <button type="button" class="cerrar" id="cerrar-contacto" aria-label="Cerrar formulario">&times;</button>
+            <h2 id="titulo-contacto">Contactanos</h2>
 
-        function mostrarSeccion(id, e) {
-            e.preventDefault();
-            document.querySelectorAll('.pagina').forEach(sec => sec.classList.add('oculto'));
-            document.getElementById(id).classList.remove('oculto');
-        }
-    </script>
+            <form id="form-contacto" action="https://formspree.io/f/xgaewbdj" method="POST" novalidate>
+                <div class="campo">
+                    <label for="nombre">Nombre</label>
+                    <div class="input-icon">
+                        <i class="fa-solid fa-user" aria-hidden="true"></i>
+                        <input type="text" id="nombre" name="nombre" autocomplete="name" aria-describedby="error-nombre" required>
+                    </div>
+                    <span class="error" id="error-nombre"></span>
+                </div>
+
+                <div class="campo">
+                    <label for="email">Correo electrónico</label>
+                    <div class="input-icon">
+                        <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                        <input type="email" id="email" name="email" autocomplete="email" aria-describedby="error-email" required>
+                    </div>
+                    <span class="error" id="error-email"></span>
+                </div>
+
+                <div class="campo">
+                    <label for="mensaje">Mensaje</label>
+                    <div class="input-icon area">
+                        <i class="fa-solid fa-message" aria-hidden="true"></i>
+                        <textarea id="mensaje" name="mensaje" aria-describedby="error-mensaje" required></textarea>
+                    </div>
+                    <span class="error" id="error-mensaje"></span>
+                </div>
+
+                <button type="submit" class="btn btn-principal btn-bloque">
+                    <i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Enviar
+                </button>
+                <p class="mensaje-form" id="mensaje-form" role="status"></p>
+            </form>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
 </body>
 </html>
