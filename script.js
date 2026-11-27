@@ -1,6 +1,3 @@
-/* ==========================================================
-   NAVEGACIÓN ENTRE SECCIONES Y MODAL DE CONTACTO
-   ========================================================== */
 const overlay = document.getElementById('overlay-contacto');
 const enlaceContacto = document.getElementById('abrir-contacto');
 
@@ -215,22 +212,18 @@ function renderCarrito() {
   totalCarrito.textContent = formatearPrecio(calcularTotal());
 }
 
-// Siempre que cambia el carrito: guardar, actualizar contador y redibujar
 function actualizarCarrito() {
   guardarCarrito();
   actualizarContador();
   renderCarrito();
 }
 
-// Botón "Agregar al carrito" de las tarjetas (las tarjetas se crean después,
-// por eso escuchamos el clic en el contenedor y no en cada botón)
 contenedorProductos.addEventListener('click', e => {
   const boton = e.target.closest('.btn-carrito');
   if (!boton) return;
   agregarAlCarrito(Number(boton.dataset.id));
 });
 
-// Botones + / − y eliminar dentro del carrito
 contenedorCarrito.addEventListener('click', e => {
   const botonCantidad = e.target.closest('.btn-cantidad');
   const botonEliminar = e.target.closest('.btn-eliminar');
